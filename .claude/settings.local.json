@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(venv/Scripts/python -c \"from core import InvoiceExtractor, ExcelExporter; print\\(''OK''\\)\")"
-    ]
-  }
-}
